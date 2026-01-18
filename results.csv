@@ -1,0 +1,51 @@
+article_id,perturbation_type,variation,base_output,perturbed_output,lexical_similarity,semantic_similarity
+0,Syntactic,Typo,"Here is a summary of the article in 3 short sentences:
+
+Digital transformation in education has significantly improved accessibility, enhanced learning outcomes, and prepared students for a technology-driven world by introducing online and blended learning, personalized education, and interactive resources. This shift has empowered teachers to focus on mentoring and critical thinking development, and has improved collaboration and communication among students. However, challenges such as the digital divide, cybersecurity concerns, and excessive screen time must be addressed through government initiatives, teacher training, and digital literacy programs to ensure effective implementation of digital education.","Here's a 3-sentence summary of the article:
+
+Digital transformation has revolutionized the education sector, enabling online and blended learning, personalized learning, and improved accessibility, and preparing students for a technology-driven world. Digital tools have also transformed the role of teachers, allowing them to focus on mentoring, critical thinking development, and interactive teaching methods, while expanding learning opportunities with e-books, online resources, and virtual experiences. However, the digital transformation in education also poses challenges, such as the digital divide, cybersecurity, and excessive screen time, which require collaboration between governments, institutions, and technology providers to address effectively.",0.2956521739130435,0.9392804503440857
+0,Syntactic,Extra punctuation,"Here is a summary of the article in 3 short sentences:
+
+Digital transformation in education has significantly improved accessibility, enhanced learning outcomes, and prepared students for a technology-driven world by introducing online and blended learning, personalized education, and interactive resources. This shift has empowered teachers to focus on mentoring and critical thinking development, and has improved collaboration and communication among students. However, challenges such as the digital divide, cybersecurity concerns, and excessive screen time must be addressed through government initiatives, teacher training, and digital literacy programs to ensure effective implementation of digital education.","Here's a 3-sentence summary of the article:
+
+The digital transformation of the education sector has led to a significant shift from traditional classrooms to dynamic digital learning environments, improving accessibility, learning outcomes, and preparing students for a technology-driven world. Digital tools have enabled online and blended learning, personalized learning, and transformed the role of teachers, making learning more interactive and engaging with e-books, online resources, and virtual labs. Despite challenges such as the digital divide and excessive screen time, digital education has the potential to produce skilled, adaptable, and future-ready learners, and requires thoughtful implementation and support from governments, institutions, and technology providers.",0.23529411764705882,0.8994013071060181
+0,Semantic Slight,Reworded,"Here is a summary of the article in 3 short sentences:
+
+Digital transformation in education has significantly improved accessibility, enhanced learning outcomes, and prepared students for a technology-driven world by introducing online and blended learning, personalized education, and interactive resources. This shift has empowered teachers to focus on mentoring and critical thinking development, and has improved collaboration and communication among students. However, challenges such as the digital divide, cybersecurity concerns, and excessive screen time must be addressed through government initiatives, teacher training, and digital literacy programs to ensure effective implementation of digital education.","Here's a 3-sentence summary of the given text:
+
+The digital transformation of the education sector has significantly improved accessibility, learning outcomes, and prepared students for a technology-driven world by introducing online and blended learning, personalized learning, and collaborative environments. This transformation has enabled effective use of digital tools, virtual resources, and AI-driven data analytics, which help teachers to focus on mentoring and interactive teaching methods. However, it also poses challenges such as the digital divide, cybersecurity concerns, and excessive screen time, which need to be addressed through collaboration and thoughtful implementation.",0.45544554455445546,0.8839432001113892
+0,Noise,Extra text,"Here is a summary of the article in 3 short sentences:
+
+Digital transformation in education has significantly improved accessibility, enhanced learning outcomes, and prepared students for a technology-driven world by introducing online and blended learning, personalized education, and interactive resources. This shift has empowered teachers to focus on mentoring and critical thinking development, and has improved collaboration and communication among students. However, challenges such as the digital divide, cybersecurity concerns, and excessive screen time must be addressed through government initiatives, teacher training, and digital literacy programs to ensure effective implementation of digital education.","The digital transformation in education has significantly improved accessibility, learning outcomes, and student preparation for a tech-driven world. Key benefits include:
+
+1. **Access to online and blended learning**: Learning management systems, virtual classrooms, and video conferencing tools allow students to learn from anywhere, especially beneficial for those in remote areas.
+2. **Personalized learning**: AI-powered systems track student performance and recommend customized materials, improving engagement and reducing dropout rates.
+3. **Digital tools for teachers**: Automated systems enable educators to focus on mentoring, critical thinking development, and interactive teaching.
+4. **Access to digital resources**: E-books, online journals, educational videos, simulations, and virtual labs make learning more interactive and engaging.
+5. **Improved collaboration and communication**: Cloud-based tools and online communities enhance teamwork and peer-to-peer learning.
+
+However, challenges still exist, including:
+
+1. **Digital divide**: Not all students have access to reliable internet or devices.
+2. **Cybersecurity and data privacy**: Handling student information requires utmost care.
+3. **Excessive screen time**: Affects health and concentration if not managed properly.
+
+Addressing these challenges requires collaboration between governments, institutions, and technology providers. Effective implementation of digital education relies on:
+
+1. **Government initiatives**: Investing in infrastructure, teacher training, and digital literacy programs.
+2. **Proper training for educators and students**: Enables meaningful and sustainable impact of technology on learning.
+
+Overall, digital transformation in education has the potential to shape skilled, adaptable, and future-ready learners.",0.1708542713567839,0.7553472518920898
+0,Semantic Major,Entity extraction,"Here is a summary of the article in 3 short sentences:
+
+Digital transformation in education has significantly improved accessibility, enhanced learning outcomes, and prepared students for a technology-driven world by introducing online and blended learning, personalized education, and interactive resources. This shift has empowered teachers to focus on mentoring and critical thinking development, and has improved collaboration and communication among students. However, challenges such as the digital divide, cybersecurity concerns, and excessive screen time must be addressed through government initiatives, teacher training, and digital literacy programs to ensure effective implementation of digital education.","Here are the key named entities extracted from the given text:
+
+1. Education sector
+2. Technology
+3. Learning management systems
+4. Artificial intelligence
+5. Data analytics
+6. Government
+7. World
+8. Schools 
+9. Institutions",0.058823529411764705,0.3440929055213928

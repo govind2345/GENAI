@@ -1,0 +1,11 @@
+groq
+sentence-transformers
+feedparser
+matplotlib
+pandas
+numpy
+flask
+flask-cors
+scikit-learn
+torch
+transformers
